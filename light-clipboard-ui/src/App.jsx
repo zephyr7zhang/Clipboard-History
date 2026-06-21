@@ -162,7 +162,7 @@ export function App() {
             <div className="app-icon">
               <ClipboardList size={34} strokeWidth={2.2} />
             </div>
-            <h1>轻剪贴板</h1>
+            <h1>Zephyr</h1>
           </div>
 
           <label className="search-box">
